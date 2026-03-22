@@ -16,17 +16,17 @@
     "random password",
     "nodejs"
   ],
-  "author": "Osemen Esezobor <your@email.com>",
+  "author": "Osemen Esezobor <osemenjoy448@gmail.com>",
   "license": "MIT",
   "dependencies": {
     "express": "^5.2.1"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/password-generator-pkg.git"
+    "url": "https://github.com/osemenjoy/password-generator.git"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/password-generator-pkg#readme",
+  "homepage": "https://github.com/osemenjoy/password-generator#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/password-generator-pkg/issues"
+    "url": "https://github.com/osemenjoy/password-generator/issues"
   }
 }

@@ -1,4 +1,4 @@
-# password-generator-pkg
+# password-generator
 
 A simple, flexible, and lightweight Node.js package to generate secure passwords, memorable passphrases, and check password strength — with zero dependencies on the core logic.
 
@@ -7,11 +7,11 @@ A simple, flexible, and lightweight Node.js package to generate secure passwords
 ## Installation
 
 ```bash
-npm install password-generator-pkg
+npm install password-generator
 ```
 
 ```bash
-yarn add password-generator-pkg
+yarn add password-generator
 ```
 
 ---
@@ -24,7 +24,7 @@ const {
   generateMultiple,
   checkStrength,
   generatePassphrase,
-} = require("password-generator-pkg");
+} = require("password-generator");
 ```
 
 ---
