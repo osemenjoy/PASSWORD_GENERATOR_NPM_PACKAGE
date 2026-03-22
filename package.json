@@ -1,0 +1,32 @@
+{
+  "name": "password-generator-npm-package",
+  "version": "1.0.0",
+  "description": "A simple and flexible Node.js package to generate secure passwords, passphrases, and check password strength.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "password",
+    "password generator",
+    "passphrase",
+    "password strength",
+    "security",
+    "random password",
+    "nodejs"
+  ],
+  "author": "Osemen Esezobor <your@email.com>",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/password-generator-pkg.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/password-generator-pkg#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/password-generator-pkg/issues"
+  }
+}
